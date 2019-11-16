@@ -1,5 +1,5 @@
 # Макет интерфейса:
-![Макет интерфейса](https://github.com/moevm/nosql2h19-clothes/blob/master/use_case.jpg)
+![Макет интерфейса](https://github.com/moevm/nosql2h19-clothes/blob/master/tmp/use_case.jpg)
 
 # Сценарий использования
 **Сценарий использования** – «Генерация графика подбора одежды по мероприятиям»
